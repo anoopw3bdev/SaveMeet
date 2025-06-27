@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Extension Popup</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup-container">
+      <h1 class="popup-title">Let's Save Meets!</h1>
+      <p class="popup-subtext">
+        Save Meet links for your frequent contacts.
+      </p>
+
+      <label for="meetLabel" class="input-label">Name</label>
+      <input
+        type="text"
+        id="meetLabel"
+        placeholder="Enter a name"
+        class="input-field"
+      />
+
+      <label for="meetCode" class="input-label">Meet link</label>
+      <input
+        type="text"
+        id="meetCode"
+        placeholder="Enter the link"
+        class="input-field"
+      />
+
+      <button id="saveBtn">Save</button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

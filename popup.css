@@ -1,0 +1,63 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: white;
+  min-width: 300px;
+  min-height: 180px;
+  display: flex;
+}
+
+.popup-container {
+  padding: 20px;
+}
+
+.popup-title {
+  margin-top: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.popup-subtext {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.input-label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 12px;
+  color: #333;
+}
+
+.input-field {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+#saveBtn {
+  margin-top: 16px;
+  padding: 10px 16px;
+  font-size: 14px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+}
+
+#saveBtn:hover {
+  background-color: #3e8ef7;
+}
